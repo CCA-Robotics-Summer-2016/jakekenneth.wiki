@@ -1,0 +1,3 @@
+I'll be honest, I struggled with the lesson on Friday. It all went a little too fast for me to keep up with and I regret not speaking up about that in the moment. I think I just need some one on one time with someone to help me understand it better, and I will ask around for that. 
+
+I did manage to upload and tweak the distance sensing code. However, my robot is simply spinning in circles and the serial monitor is consistently reading "invalid reading straight ahead".

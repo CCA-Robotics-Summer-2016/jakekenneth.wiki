@@ -10,4 +10,9 @@ After closer inspection, we noticed that one of my solder joints wasn't fully co
 Motors
 Tested my motors using the Blink program. For the left side I used pins 7, 8, and 9 with 8 as my enable2. For the right side I used pins 4, 2, and 10 with 2 as enable1. Both worked great through my shield!
 
+Ultrasonic Distance Measuring Sensors
+In my first run of testing this sensor, the serial monitor read straight zeros.
+I went back into the class notes and found the proper test code and switched Trig to pin11 and Echo to pin12.
+It worked splendidly!
+
 

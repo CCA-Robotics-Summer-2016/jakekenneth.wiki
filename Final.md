@@ -16,4 +16,8 @@ I went back into the class notes and found the proper test code and switched Tri
 It worked splendidly!
 
 In uploading my final code, I got the error message "'measureDistance' was not declared in this scope".
+I went through and checked all my brackets and I had to add 3 brackets to close the loop.
 
+Then I got the error "'leftDistance' was not declared in this scope". So I had to put it within the "if" loop statement. 
+
+No more error messages now, however, I now have no motor function.

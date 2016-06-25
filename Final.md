@@ -15,4 +15,5 @@ In my first run of testing this sensor, the serial monitor read straight zeros.
 I went back into the class notes and found the proper test code and switched Trig to pin11 and Echo to pin12.
 It worked splendidly!
 
+In uploading my final code, I got the error message "'measureDistance' was not declared in this scope".
 

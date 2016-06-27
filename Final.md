@@ -21,3 +21,5 @@ I went through and checked all my brackets and I had to add 3 brackets to close 
 Then I got the error "'leftDistance' was not declared in this scope". So I had to put it within the "if" loop statement. 
 
 No more error messages now, however, I now have no motor function.
+
+Serial Monitor was showing zero from the ultrasonic distance measuring sensor, so I switched out my sensor for a different one and got accurate readings.
